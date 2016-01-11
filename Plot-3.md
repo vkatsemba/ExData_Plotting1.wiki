@@ -1,0 +1,1 @@
+![Plot 3](http://s28.postimg.org/eycnyd2dp/Plot3.png)
